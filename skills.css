@@ -1,0 +1,111 @@
+/* SAME BACKGROUND */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1e2a78, #9c6b8f);
+}
+
+/* SECTION */
+.skills-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+/* CONTAINER */
+.skills-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+/* CARD STYLE (SAME EDUCATION STYLE) */
+.skill-card {
+  width: 200px;
+  height: 200px;
+
+  background: white;
+  border-radius: 15px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 10px;
+
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+/* ANIMATION */
+.skill-card {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HOVER EFFECT */
+.skill-card:hover {
+  transform: scale(1.15) translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  z-index: 10;
+}
+
+/* TEXT */
+.skill-card h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #111;
+  font-weight: 700;
+}
+
+.skill-card p {
+  color: #222;
+  font-weight: 500;
+  margin: 3px 0;
+}
+
+/* NAV BUTTONS (SAME AS EDUCATION) */
+.page-buttons {
+  position: absolute;
+  bottom: 75px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #ff7eb3, #ff758c);
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  transform: scale(1.1);
+}
