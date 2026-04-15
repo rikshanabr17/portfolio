@@ -26,13 +26,13 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 40px;
+  gap: 60px;
 }
 
 /* CARD STYLE (SAME EDUCATION STYLE) */
 .skill-card {
-  width: 200px;
-  height: 200px;
+  width: 260px;
+  height: 260px;
 
   background: white;
   border-radius: 15px;
@@ -43,7 +43,7 @@ body {
   align-items: center;
 
   text-align: center;
-  padding: 10px;
+  padding: 20px;
 
   transition: 0.4s;
   cursor: pointer;
@@ -74,10 +74,11 @@ body {
 
 /* TEXT */
 .skill-card h3 {
-  font-size: 16px;
-  margin-bottom: 8px;
+  font-size: 18px;
+  margin-bottom: 10px;
   color: #111;
   font-weight: 700;
+  margin-top: -40px;
 }
 
 .skill-card p {
@@ -109,3 +110,4 @@ body {
 .nav-btn:hover {
   transform: scale(1.1);
 }
+
